@@ -1,0 +1,156 @@
+{
+ "_about": {
+  "packaged_at": "2026-11-20T04:08:41+00:00",
+  "retrieved_at_definition": "when bytes were fetched from the upstream source; batch-level where per-file times were not recorded"
+ },
+ "data/ends_coding_sheet.csv": {
+  "note": "derived/authored in-repo; see README Provenance",
+  "packaged_at": "2026-11-20T04:08:41+00:00",
+  "sha256": "fe06431fc4f3e72568dcea8194b020bdc36cc8ca883b6998a0a1b671911c1d75"
+ },
+ "data/fifa_crosscheck.csv": {
+  "note": "derived/authored in-repo; see README Provenance",
+  "packaged_at": "2026-11-20T04:08:41+00:00",
+  "sha256": "9b51a9b929c22dad7abe00001885c209c00c7e4fd39ceb84e66ae46cea1a8f28"
+ },
+ "data/ingest_notes.csv": {
+  "note": "derived/authored in-repo; see README Provenance",
+  "packaged_at": "2026-11-20T04:08:41+00:00",
+  "sha256": "518042d6968f51eef9cbd346aac3b45f246545129cc45896c0de43ae35311faf"
+ },
+ "data/matches.csv": {
+  "note": "derived/authored in-repo; see README Provenance",
+  "packaged_at": "2026-11-20T04:08:41+00:00",
+  "sha256": "1a65771d5ff44fe5f5f373a9cb8768764e1810332c4bea03e07f80b1f44b3eaf"
+ },
+ "data/stadium_axes.json": {
+  "retrieval_note": "batch-level time",
+  "retrieved_at": "2026-11-20T03:52:00+00:00",
+  "sha256": "8b1520eaa95fd11da13f1fcbd6052f2dce63ce36e4d196131bfa6f1916eb594f",
+  "source_url": "https://overpass-api.de/api/interpreter (stadium polygons; building long axis via PCA, NOT verified pitch axis)"
+ },
+ "data/stadium_coords.json": {
+  "retrieval_note": "batch-level time",
+  "retrieved_at": "2026-11-20T03:45:00+00:00",
+  "sha256": "f61992d60b24b9b5fd6e7880af3d75d6240096cd433c9b0022d2dcdff8cc5e7d",
+  "source_url": "https://en.wikipedia.org/w/api.php (geocoding per stadium article)"
+ },
+ "raw/weather_AT&T_Stadium.json": {
+  "retrieval_note": "all 16 files fetched in one scripted run; per-file times within the run not individually recorded",
+  "retrieved_at": "2026-11-20T04:00:13+00:00",
+  "sha256": "292252d23cfc5d3b9fc3523f833334fbc180cde411fec98a79c569b0ad92343b",
+  "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=32.74777778&longitude=-97.09277778&start_date=2026-06-10&end_date=2026-07-20&hourly=wind_speed_10m,wind_direction_10m,temperature_2m,relative_humidity_2m,precipitation&timezone=auto&wind_speed_unit=kmh"
+ },
+ "raw/weather_Arrowhead_Stadium.json": {
+  "retrieval_note": "all 16 files fetched in one scripted run; per-file times within the run not individually recorded",
+  "retrieved_at": "2026-11-20T04:00:13+00:00",
+  "sha256": "13ef702872a6ac45c12861105d46e85fc0dc5afba3a844a1701a4ab8649ab1df",
+  "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=39.04888889&longitude=-94.48388889&start_date=2026-06-10&end_date=2026-07-20&hourly=wind_speed_10m,wind_direction_10m,temperature_2m,relative_humidity_2m,precipitation&timezone=auto&wind_speed_unit=kmh"
+ },
+ "raw/weather_BC_Place.json": {
+  "retrieval_note": "all 16 files fetched in one scripted run; per-file times within the run not individually recorded",
+  "retrieved_at": "2026-11-20T04:00:13+00:00",
+  "sha256": "7ca4fe5ed5ca8cb8deccc5afac59cf1d350186183595942e266c13280639bdc5",
+  "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=49.27666667&longitude=-123.11194444&start_date=2026-06-10&end_date=2026-07-20&hourly=wind_speed_10m,wind_direction_10m,temperature_2m,relative_humidity_2m,precipitation&timezone=auto&wind_speed_unit=kmh"
+ },
+ "raw/weather_BMO_Field.json": {
+  "retrieval_note": "all 16 files fetched in one scripted run; per-file times within the run not individually recorded",
+  "retrieved_at": "2026-11-20T04:00:13+00:00",
+  "sha256": "a5aa861d81277598c245936facaa9203a90f8009a4c9f74a50849d36f1492f62",
+  "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=43.63333333&longitude=-79.41861111&start_date=2026-06-10&end_date=2026-07-20&hourly=wind_speed_10m,wind_direction_10m,temperature_2m,relative_humidity_2m,precipitation&timezone=auto&wind_speed_unit=kmh"
+ },
+ "raw/weather_Estadio_Akron.json": {
+  "retrieval_note": "all 16 files fetched in one scripted run; per-file times within the run not individually recorded",
+  "retrieved_at": "2026-11-20T04:00:13+00:00",
+  "sha256": "ab13a5a24588b320e4480d1e1f0735ba368483965d6cb16523e5f07be9923d34",
+  "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=20.68166667&longitude=-103.46277778&start_date=2026-06-10&end_date=2026-07-20&hourly=wind_speed_10m,wind_direction_10m,temperature_2m,relative_humidity_2m,precipitation&timezone=auto&wind_speed_unit=kmh"
+ },
+ "raw/weather_Estadio_Azteca.json": {
+  "retrieval_note": "all 16 files fetched in one scripted run; per-file times within the run not individually recorded",
+  "retrieved_at": "2026-11-20T04:00:13+00:00",
+  "sha256": "366c65aa9ab91d184dbc30ef2d96522a0c52c43a4d9202a298c6e6fca55e96d8",
+  "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=19.303&longitude=-99.1505&start_date=2026-06-10&end_date=2026-07-20&hourly=wind_speed_10m,wind_direction_10m,temperature_2m,relative_humidity_2m,precipitation&timezone=auto&wind_speed_unit=kmh"
+ },
+ "raw/weather_Estadio_BBVA.json": {
+  "retrieval_note": "all 16 files fetched in one scripted run; per-file times within the run not individually recorded",
+  "retrieved_at": "2026-11-20T04:00:13+00:00",
+  "sha256": "a0ae1a4907c987bbac4cd48f6c9909bd65dc318c4cb0396731895626637f587b",
+  "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=25.66916667&longitude=-100.24444444&start_date=2026-06-10&end_date=2026-07-20&hourly=wind_speed_10m,wind_direction_10m,temperature_2m,relative_humidity_2m,precipitation&timezone=auto&wind_speed_unit=kmh"
+ },
+ "raw/weather_Gillette_Stadium.json": {
+  "retrieval_note": "all 16 files fetched in one scripted run; per-file times within the run not individually recorded",
+  "retrieved_at": "2026-11-20T04:00:13+00:00",
+  "sha256": "fc9b9985cdc813feae161dc5966f535375313300fa6e3c9eb64d4290bc547796",
+  "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=42.091&longitude=-71.264&start_date=2026-06-10&end_date=2026-07-20&hourly=wind_speed_10m,wind_direction_10m,temperature_2m,relative_humidity_2m,precipitation&timezone=auto&wind_speed_unit=kmh"
+ },
+ "raw/weather_Hard_Rock_Stadium.json": {
+  "retrieval_note": "all 16 files fetched in one scripted run; per-file times within the run not individually recorded",
+  "retrieved_at": "2026-11-20T04:00:13+00:00",
+  "sha256": "ccca1b31fca265043a3424b429c9f6c74fe7d48f23d440552472a33ce5747280",
+  "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=25.95805556&longitude=-80.23888889&start_date=2026-06-10&end_date=2026-07-20&hourly=wind_speed_10m,wind_direction_10m,temperature_2m,relative_humidity_2m,precipitation&timezone=auto&wind_speed_unit=kmh"
+ },
+ "raw/weather_Levis_Stadium.json": {
+  "retrieval_note": "all 16 files fetched in one scripted run; per-file times within the run not individually recorded",
+  "retrieved_at": "2026-11-20T04:00:13+00:00",
+  "sha256": "494e1746d6ec71e3687069df283a3c48bc1b6224cfd964729c969b2bb7d3032c",
+  "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.403&longitude=-121.97&start_date=2026-06-10&end_date=2026-07-20&hourly=wind_speed_10m,wind_direction_10m,temperature_2m,relative_humidity_2m,precipitation&timezone=auto&wind_speed_unit=kmh"
+ },
+ "raw/weather_Lincoln_Financial_Field.json": {
+  "retrieval_note": "all 16 files fetched in one scripted run; per-file times within the run not individually recorded",
+  "retrieved_at": "2026-11-20T04:00:13+00:00",
+  "sha256": "4d8d06fa87174806aecd06c56c47ba6b421b884e0da183e420b8cfec2148c739",
+  "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=39.90083333&longitude=-75.1675&start_date=2026-06-10&end_date=2026-07-20&hourly=wind_speed_10m,wind_direction_10m,temperature_2m,relative_humidity_2m,precipitation&timezone=auto&wind_speed_unit=kmh"
+ },
+ "raw/weather_Lumen_Field.json": {
+  "retrieval_note": "all 16 files fetched in one scripted run; per-file times within the run not individually recorded",
+  "retrieved_at": "2026-11-20T04:00:13+00:00",
+  "sha256": "6b6ef350777e347b7a3e5eabcc063991023a6cc60d7b2b498b43486c706e48bd",
+  "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=47.5952&longitude=-122.3316&start_date=2026-06-10&end_date=2026-07-20&hourly=wind_speed_10m,wind_direction_10m,temperature_2m,relative_humidity_2m,precipitation&timezone=auto&wind_speed_unit=kmh"
+ },
+ "raw/weather_Mercedes-Benz_Stadium.json": {
+  "retrieval_note": "all 16 files fetched in one scripted run; per-file times within the run not individually recorded",
+  "retrieved_at": "2026-11-20T04:00:13+00:00",
+  "sha256": "8e5fd03e40ab62ea6391225ff99658d2a01560723d3496f1c4a37e75fb64f795",
+  "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=33.75555556&longitude=-84.4&start_date=2026-06-10&end_date=2026-07-20&hourly=wind_speed_10m,wind_direction_10m,temperature_2m,relative_humidity_2m,precipitation&timezone=auto&wind_speed_unit=kmh"
+ },
+ "raw/weather_MetLife_Stadium.json": {
+  "retrieval_note": "all 16 files fetched in one scripted run; per-file times within the run not individually recorded",
+  "retrieved_at": "2026-11-20T04:00:13+00:00",
+  "sha256": "5875c44d53a1cdb0c20d685eb39d1dc6292ace429fa971f4506306c66a1bd81c",
+  "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.81361111&longitude=-74.07444444&start_date=2026-06-10&end_date=2026-07-20&hourly=wind_speed_10m,wind_direction_10m,temperature_2m,relative_humidity_2m,precipitation&timezone=auto&wind_speed_unit=kmh"
+ },
+ "raw/weather_NRG_Stadium.json": {
+  "retrieval_note": "all 16 files fetched in one scripted run; per-file times within the run not individually recorded",
+  "retrieved_at": "2026-11-20T04:00:13+00:00",
+  "sha256": "f431d779bc3056a0064e35d8a5f58edda6f6e70f4062e3f3a5e193f78af4b45d",
+  "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=29.68472222&longitude=-95.41083333&start_date=2026-06-10&end_date=2026-07-20&hourly=wind_speed_10m,wind_direction_10m,temperature_2m,relative_humidity_2m,precipitation&timezone=auto&wind_speed_unit=kmh"
+ },
+ "raw/weather_SoFi_Stadium.json": {
+  "retrieval_note": "all 16 files fetched in one scripted run; per-file times within the run not individually recorded",
+  "retrieved_at": "2026-11-20T04:00:13+00:00",
+  "sha256": "e90d7716c69f3bc57fc625a02d542999c7327ca586db2020a46f58ee903e86b4",
+  "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=33.953&longitude=-118.339&start_date=2026-06-10&end_date=2026-07-20&hourly=wind_speed_10m,wind_direction_10m,temperature_2m,relative_humidity_2m,precipitation&timezone=auto&wind_speed_unit=kmh"
+ },
+ "raw/wikitext": {
+  "files": {
+   "final.json": "c03e485d8d418ff912f9ffb263efa56b18f9d4571ac8d8357a846fec30d4865d",
+   "group_A.json": "fd7584f5950f790c542d8c4a31e033fd7bd46bf2533e114d0fcfa3f066b40aa3",
+   "group_B.json": "d5d26f98c399141212aa20e9c211d5e43c321dbfde53b3328362ed49d82b6eb0",
+   "group_C.json": "a85b1957c2035892a2f16a3b2e3e4d47dcc61356f9aff8922cfc98ab67df63a9",
+   "group_D.json": "15667ee3a02945a15d9f4a7e79ef76b36569553963b56385c8bb7da7d2bfb197",
+   "group_E.json": "82342857a654f6a42ba321c24baf5570a6b08c5dd29a64bb79fcbfaa84fda3e9",
+   "group_F.json": "0b2dfe90ca4cd4f856d82c12e6aa13f4170bbcf1c0162a640bf75e982ff3e48a",
+   "group_G.json": "e378a3e029af805b96ca45842e8764bdd73a5ccba9deaae523b6ee517d4c43dd",
+   "group_H.json": "49ebd8562437a600be90b1a5924f7fa33b997cca0722f18bd977cc636af6fcea",
+   "group_I.json": "7112362057b8c564fa25a04d632cf6a86549a7737a90fa3da12739a2f94dbb1b",
+   "group_J.json": "16cfe764c94cb419138be824b849f5356533b12cad8ba811cd7edc93565be5a2",
+   "group_K.json": "04012ccdcd3d3e487397f3490c5a87ea57f0094b81f419dfff35910f041b3601",
+   "group_L.json": "795d948eccbcf4244ff9dd34dfbb8f344886e9e50292258d518f60fdc2758ddb",
+   "knockout.json": "903b0196188586541dc831cae85a5bb419457e86e050195a9200667d39952e0b",
+   "r32.json": "b500777c4e04be110600f2890e851ce38f622723a12cea815a78e5ca80b6af4d"
+  },
+  "retrieval_note": "window from per-file mtimes of the original fetch; exact per-file seconds not recorded",
+  "retrieved_at": "2026-11-20T03:47:00+00:00/2026-11-20T03:50:00+00:00",
+  "source_url": "https://en.wikipedia.org/w/api.php (action=parse, prop=wikitext; 2026 FIFA World Cup group A-L, round-of-32, knockout-stage and final articles)"
+ }
+}
