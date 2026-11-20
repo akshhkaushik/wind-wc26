@@ -1,0 +1,36 @@
+test run 2026-11-20T04:08:47Z
+test_broken_schema_preserves_db (test_build.BuildSafety) ... /downloads/wind-wc26/tests/test_build.py:23: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/wc26testgc70ast7/data/wc26.sqlite'>
+  return hashlib.sha256(open(os.path.join(dst, 'data', 'wc26.sqlite'), 'rb').read()).hexdigest()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/downloads/wind-wc26/tests/test_build.py:76: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/wc26testgc70ast7/db/schema.sql' mode='a' encoding='UTF-8'>
+  open(p, 'a').write('\nCREATE TABLE matches (oops);\n')  # duplicate table -> mid-build failure
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_clean_build_and_counts (test_build.BuildSafety) ... ok
+test_crosscheck_ids_must_cover_1_to_104 (test_build.BuildSafety) ... /downloads/wind-wc26/tests/test_build.py:83: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/wc26testxhkpvu_8/data/fifa_crosscheck.csv' mode='r' encoding='UTF-8'>
+  rows = list(csv.reader(open(p)))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_malformed_matches_csv_preserves_db (test_build.BuildSafety) ... /downloads/wind-wc26/tests/test_build.py:23: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/wc26test_3tjmz9d/data/wc26.sqlite'>
+  return hashlib.sha256(open(os.path.join(dst, 'data', 'wc26.sqlite'), 'rb').read()).hexdigest()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/downloads/wind-wc26/tests/test_build.py:55: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/wc26test_3tjmz9d/data/matches.csv' mode='r' encoding='UTF-8'>
+  rows = open(p).read().splitlines()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/downloads/wind-wc26/tests/test_build.py:56: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/wc26test_3tjmz9d/data/matches.csv' mode='w' encoding='UTF-8'>
+  open(p, 'w').write('\n'.join(rows[:-5]))  # truncate to 99 matches
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_missing_weather_file_preserves_db (test_build.BuildSafety) ... /downloads/wind-wc26/tests/test_build.py:23: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/wc26testhpwnfm4m/data/wc26.sqlite'>
+  return hashlib.sha256(open(os.path.join(dst, 'data', 'wc26.sqlite'), 'rb').read()).hexdigest()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_verification_survives_rebuild (test_build.BuildSafety) ... /downloads/wind-wc26/tests/test_build.py:47: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/wc26testnbs74zmt/data/fifa_crosscheck.csv' mode='r' encoding='UTF-8'>
+  xmap = {int(x['match_id']): x['result'] for x in csv.DictReader(open(os.path.join(self.tmp, 'data', 'fifa_crosscheck.csv')))}
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 1.163s
+
+OK

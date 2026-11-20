@@ -1,0 +1,9 @@
+smoke on fresh unzip 2026-11-20T04:08:49Z
+PASS stadiums 16
+PASS matches 104
+PASS team_halves 416
+PASS weather rows 15744
+PASS matches missing kickoff-day weather 0
+PASS weather rows with ts_utc + tz 15744
+PASS matches with fifa_url 104
+PASS halves per match 104
